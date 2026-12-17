@@ -1,6 +1,6 @@
 # Pulse · 5G 经营决策台
 
-[打开交互演示](https://elodie-ly.github.io/portfolio_Liu_Yunyi/pulse/) ｜ [作品集](https://elodie-ly.github.io/portfolio_Liu_Yunyi/n1/)
+[English demo](https://elodie-ly.github.io/elodie-portfolio-main/pulse/) · [English documentation & source](https://github.com/elodie-ly/elodie-portfolio-main/tree/main/pulse) · [中文演示](https://elodie-ly.github.io/portfolio_Liu_Yunyi/pulse/) ｜ [作品集](https://elodie-ly.github.io/portfolio_Liu_Yunyi/n1/)
 
 刘韫祎 · AI 辅助开发的个人原型。所有业务数据均为模拟，不涉及运营商内部资料。
 
